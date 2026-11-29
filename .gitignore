@@ -4,6 +4,7 @@ cars_dataset.csv
 # Generated data (re-created by notebook 01)
 data/*.csv
 data/*.parquet
+data/*.pkl
 
 # Python
 __pycache__/

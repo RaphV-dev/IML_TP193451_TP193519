@@ -5,6 +5,8 @@
   "n_rows": 100000,
   "n_columns_raw": 437,
   "n_columns_reduced": 305,
+  "reduced_dataset_path": "../data/cars_reduced.parquet",
+  "reduced_format": "parquet",
   "dropped_groups": {
     "A_identifiers_and_raw_dates": [
       "vehicle_id",
