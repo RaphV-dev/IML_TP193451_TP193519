@@ -1,6 +1,14 @@
 {
   "target": "current_market_price",
   "csv_separator": ";",
+  "read_csv_kwargs": {
+    "sep": ";",
+    "low_memory": false,
+    "keep_default_na": false,
+    "na_values": [
+      ""
+    ]
+  },
   "source_url": "https://huggingface.co/datasets/WarP03/cars_dataset/resolve/main/cars_dataset.csv",
   "n_rows": 100000,
   "n_columns_raw": 437,
