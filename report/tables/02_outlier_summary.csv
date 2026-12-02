@@ -1,0 +1,16 @@
+column,skew,tukey_1.5,tukey_3,robust_z>5,scale_used,n_above_median,n_below_median,pct_flagged
+current_market_price,3.61,9168,4753,0,log1p,0,0,0.0
+odometer_km,1.76,3182,283,9905,log1p,0,9905,9.905
+annual_mileage_km,0.75,1293,5,5,raw,5,0,0.005
+warranty_remaining_km,0.65,0,0,0,raw,0,0,0.0
+engine_power_hp,1.12,2934,65,0,log1p,0,0,0.0
+engine_torque_nm,1.25,3417,290,0,log1p,0,0,0.0
+engine_displacement_cc,0.51,0,0,0,raw,0,0,0.0
+curb_weight_kg,0.74,911,0,0,raw,0,0,0.0
+length_mm,0.8,2460,0,0,raw,0,0,0.0
+width_mm,0.46,186,0,0,raw,0,0,0.0
+height_mm,0.29,0,0,0,raw,0,0,0.0
+wheelbase_mm,0.97,3223,0,0,raw,0,0,0.0
+fuel_consumption_combined_l_100km,0.17,2578,0,37,raw,37,0,0.037
+fuel_efficiency_kmpl,-0.4,0,0,0,raw,0,0,0.0
+co2_emissions_g_km,0.23,2527,50,51,raw,51,0,0.051

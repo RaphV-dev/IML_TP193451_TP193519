@@ -1,0 +1,13 @@
+,SMD Unknown vs rest
+adaptive_cruise_control,-0.02
+safety_feature_count,-0.02
+luxury_feature_count,-0.02
+premium_audio,-0.017
+handling_score,-0.017
+dealer_listing,-0.016
+luxury_segment,-0.015
+leather_interior,-0.015
+taxi_vehicle,0.015
+total_feature_count,-0.015
+overall_safety_score,-0.015
+dealer_customer_satisfaction,0.015

@@ -1,0 +1,16 @@
+feature_a,feature_b,spearman
+warranty_remaining_months,warranty_remaining_years,1.0
+engine_cylinders,valve_count,1.0
+manufacturer_warranty_years,manufacturer_warranty_km,1.0
+reliability_score,major_repair_probability,-1.0
+average_breakdown_frequency,major_repair_probability,1.0
+fuel_cost_per_100km,fuel_cost_index,1.0
+reliability_score,average_breakdown_frequency,-1.0
+accident_count,minor_accident_count,1.0
+battery_capacity_kwh,electric_range_km,0.999
+battery_capacity_kwh,battery_warranty_years,0.998
+battery_capacity_kwh,charging_time_hours,0.998
+battery_capacity_kwh,ac_charging_time_hours,0.998
+battery_warranty_years,battery_warranty_km,0.998
+battery_capacity_kwh,battery_warranty_km,0.998
+electric_range_km,battery_warranty_years,0.998

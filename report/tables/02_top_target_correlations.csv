@@ -1,0 +1,16 @@
+,spearman with price
+vehicle_age,-0.782
+last_service_mileage,-0.753
+odometer_km,-0.747
+service_count,-0.744
+minor_service_count,-0.741
+next_service_due_km,-0.736
+overall_condition_score,0.734
+oil_change_frequency,-0.733
+tire_replacement_count,-0.733
+major_service_count,-0.718
+exterior_condition_score,0.716
+interior_condition_score,0.714
+battery_replacement_count,-0.714
+paint_condition_score,0.704
+brake_service_count,-0.702

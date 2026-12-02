@@ -1,0 +1,13 @@
+column,kind,n_levels,eta2_log_price,tree_cv_r2_log_price,price_to_segment_acc,majority_baseline,verdict
+luxury_segment,segment,2,0.237,0.236,0.843,0.735,ok
+performance_segment,segment,2,0.099,0.096,0.718,0.671,ok
+family_segment,segment,2,0.016,0.014,0.903,0.903,ok
+economy_segment,segment,2,0.062,0.065,0.81,0.81,ok
+vehicle_segment,segment,8,0.244,0.238,0.434,0.371,ok
+brand_segment,segment,2,0.255,0.254,0.884,0.802,ok
+market_segment,segment,8,0.244,0.238,0.434,0.371,ok
+brand_premium_index,benchmark (legitimate),11,,0.265,,,
+vehicle_age,benchmark (legitimate),16,,0.612,,,
+overall_condition_score,benchmark (legitimate),847,,0.54,,,
+total_feature_count,benchmark (legitimate),41,,0.301,,,
+odometer_km,benchmark (legitimate),71390,,0.545,,,

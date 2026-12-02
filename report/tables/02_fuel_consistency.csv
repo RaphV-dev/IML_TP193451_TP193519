@@ -1,0 +1,7 @@
+,spearman with fuel_consumption_combined_l_100km,spearman with fuel_efficiency_kmpl
+fuel_consumption_city_l_100km,0.99,-0.99
+fuel_consumption_highway_l_100km,0.977,-0.977
+co2_emissions_g_km,0.972,-0.972
+engine_displacement_cc,0.917,-0.917
+engine_power_hp,0.731,-0.731
+curb_weight_kg,0.371,-0.371

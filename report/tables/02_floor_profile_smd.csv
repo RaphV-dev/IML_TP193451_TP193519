@@ -1,0 +1,13 @@
+,SMD floored vs rest
+vehicle_age,2.49
+overall_condition_score,-2.45
+interior_condition_score,-2.36
+exterior_condition_score,-2.35
+paint_condition_score,-2.3
+mechanical_condition_score,-2.24
+last_service_mileage,2.19
+next_service_due_km,2.11
+odometer_km,2.07
+tire_condition_score,-2.0
+service_count,1.89
+tire_replacement_count,1.88

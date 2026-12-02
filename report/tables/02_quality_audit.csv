@@ -1,0 +1,19 @@
+rule,description,n_violations,pct_rows,n_in_EV_rows,n_in_non_EV_rows
+R01,price >= 500,0,0.0,0,0
+R02,odometer_km >= 0,0,0.0,0,0
+R03,"vehicle_age in [0, 30]",0,0.0,0,0
+R04,"fuel consumption combined in [3.5, 25] L/100 km",8134,8.134,8134,0
+R05,engine_power_hp >= 50,0,0.0,0,0
+R06,"length_mm in [2500, 6500]",0,0.0,0,0
+R07,"width_mm in [1400, 2300]",0,0.0,0,0
+R08,"height_mm in [1000, 2500]",0,0.0,0,0
+R09,"wheelbase_mm in [1800, 4000]",0,0.0,0,0
+R10,"curb_weight_kg in [600, 4500]",0,0.0,0,0
+R11,EV flag = 1 but charging_type = 'Not Applicable',0,0.0,0,0
+R12,EV flag = 0 but charging_type is a real charger,0,0.0,0,0
+R13,hybrid flag = 1 but hybrid_type = 'None',0,0.0,0,0
+R14,hybrid flag = 0 but hybrid_type is not 'None',0,0.0,0,0
+R15,vehicle is both EV and hybrid,0,0.0,0,0
+R16,EV flag = 0 but battery_capacity_kwh > 0,0,0.0,0,0
+R17,EV flag = 1 but battery_capacity_kwh <= 0,0,0.0,0,0
+R18,drive_type differs from the usual drive_type of its drivetrain,0,0.0,0,0

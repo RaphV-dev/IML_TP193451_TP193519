@@ -1,0 +1,225 @@
+{
+  "n_rows": 100000,
+  "quality_rules": {
+    "R01": {
+      "description": "price >= 500",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R02": {
+      "description": "odometer_km >= 0",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R03": {
+      "description": "vehicle_age in [0, 30]",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R04": {
+      "description": "fuel consumption combined in [3.5, 25] L/100 km",
+      "n_violations": 8134,
+      "n_in_EV_rows": 8134,
+      "n_in_non_EV_rows": 0
+    },
+    "R05": {
+      "description": "engine_power_hp >= 50",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R06": {
+      "description": "length_mm in [2500, 6500]",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R07": {
+      "description": "width_mm in [1400, 2300]",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R08": {
+      "description": "height_mm in [1000, 2500]",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R09": {
+      "description": "wheelbase_mm in [1800, 4000]",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R10": {
+      "description": "curb_weight_kg in [600, 4500]",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R11": {
+      "description": "EV flag = 1 but charging_type = 'Not Applicable'",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R12": {
+      "description": "EV flag = 0 but charging_type is a real charger",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R13": {
+      "description": "hybrid flag = 1 but hybrid_type = 'None'",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R14": {
+      "description": "hybrid flag = 0 but hybrid_type is not 'None'",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R15": {
+      "description": "vehicle is both EV and hybrid",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R16": {
+      "description": "EV flag = 0 but battery_capacity_kwh > 0",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R17": {
+      "description": "EV flag = 1 but battery_capacity_kwh <= 0",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    },
+    "R18": {
+      "description": "drive_type differs from the usual drive_type of its drivetrain",
+      "n_violations": 0,
+      "n_in_EV_rows": 0,
+      "n_in_non_EV_rows": 0
+    }
+  },
+  "rows_with_any_violation": 8134,
+  "outliers": {
+    "robust_z_rows": 9977,
+    "isolation_forest": {
+      "n_flagged": 500,
+      "n_also_flagged_by_robust_z": 274,
+      "share_also_flagged": 0.548
+    },
+    "per_column": {
+      "current_market_price": 0,
+      "odometer_km": 9905,
+      "annual_mileage_km": 5,
+      "warranty_remaining_km": 0,
+      "engine_power_hp": 0,
+      "engine_torque_nm": 0,
+      "engine_displacement_cc": 0,
+      "curb_weight_kg": 0,
+      "length_mm": 0,
+      "width_mm": 0,
+      "height_mm": 0,
+      "wheelbase_mm": 0,
+      "fuel_consumption_combined_l_100km": 37,
+      "fuel_efficiency_kmpl": 0,
+      "co2_emissions_g_km": 51
+    }
+  },
+  "fuel_consistency": {
+    "n_compared_rows": 89122,
+    "spearman_kmpl_vs_l100": -1.0,
+    "median_ratio": 1.0,
+    "share_ratio_within_10pct": 1.0
+  },
+  "charging_consistency": {
+    "n_compared_rows": 8134,
+    "spearman": 0.0473,
+    "share_identical_within_1pct": 0.018,
+    "ratio_quantiles_1_50_99": [
+      0.379,
+      1.011,
+      2.781
+    ]
+  },
+  "segment_leakage": [
+    {
+      "column": "luxury_segment",
+      "tree_cv_r2_log_price": 0.236,
+      "price_to_segment_acc": 0.843,
+      "majority_baseline": 0.735,
+      "verdict": "ok"
+    },
+    {
+      "column": "performance_segment",
+      "tree_cv_r2_log_price": 0.096,
+      "price_to_segment_acc": 0.718,
+      "majority_baseline": 0.671,
+      "verdict": "ok"
+    },
+    {
+      "column": "family_segment",
+      "tree_cv_r2_log_price": 0.014,
+      "price_to_segment_acc": 0.903,
+      "majority_baseline": 0.903,
+      "verdict": "ok"
+    },
+    {
+      "column": "economy_segment",
+      "tree_cv_r2_log_price": 0.065,
+      "price_to_segment_acc": 0.81,
+      "majority_baseline": 0.81,
+      "verdict": "ok"
+    },
+    {
+      "column": "vehicle_segment",
+      "tree_cv_r2_log_price": 0.238,
+      "price_to_segment_acc": 0.434,
+      "majority_baseline": 0.371,
+      "verdict": "ok"
+    },
+    {
+      "column": "brand_segment",
+      "tree_cv_r2_log_price": 0.254,
+      "price_to_segment_acc": 0.884,
+      "majority_baseline": 0.802,
+      "verdict": "ok"
+    },
+    {
+      "column": "market_segment",
+      "tree_cv_r2_log_price": 0.238,
+      "price_to_segment_acc": 0.434,
+      "majority_baseline": 0.371,
+      "verdict": "ok"
+    }
+  ],
+  "maintenance_unknown": {
+    "share_unknown": 0.334,
+    "max_abs_smd_features": 0.02,
+    "smd_log_price": -0.01,
+    "n_features_abs_smd_above_0.1": 0
+  },
+  "price_floor": {
+    "n_floored": 9645,
+    "share_floored": 0.0964,
+    "n_between_floor_and_3000": 6745,
+    "n_between_3000_and_4000": 5117
+  },
+  "collinearity": {
+    "pairs_abs_spearman_above_0.9": 114,
+    "pairs_abs_spearman_above_0.95": 69,
+    "pairs_abs_spearman_above_0.99": 51,
+    "n_numeric_features": 151
+  },
+  "flags_file": "../data/noise_flags.parquet"
+}

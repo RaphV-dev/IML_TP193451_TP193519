@@ -1,0 +1,6 @@
+,spearman with price
+dealer_rating,0.003
+dealer_experience_years,-0.003
+dealer_inventory_size,0.001
+dealer_customer_satisfaction,-0.001
+dealer_sales_volume,0.0
