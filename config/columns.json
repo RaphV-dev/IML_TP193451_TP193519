@@ -812,5 +812,19 @@
   },
   "n_duplicate_rows_dropped_step03": 0,
   "n_rows_cleaned": 100000,
-  "n_columns_cleaned": 296
+  "n_columns_cleaned": 296,
+  "train_path": "../data/train.parquet",
+  "test_path": "../data/test.parquet",
+  "split": {
+    "test_size": 0.2,
+    "train_size": 0.8,
+    "random_state": 42,
+    "shuffle": true,
+    "stratified_on": "floor stratum + 10 price deciles of the other rows",
+    "n_train": 80000,
+    "n_test": 20000,
+    "floor_share_train": 0.09645,
+    "floor_share_test": 0.09645,
+    "index": "original row number of the cleaned dataset (kept as the Parquet index)"
+  }
 }

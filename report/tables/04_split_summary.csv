@@ -1,0 +1,4 @@
+set,rows,share_%,mean_price,share_at_floor_%
+cleaned dataset,100000,100.0,19852.447,9.645
+train,80000,80.0,19865.545,9.645
+test (locked until Step 08),20000,20.0,19800.057,9.645
