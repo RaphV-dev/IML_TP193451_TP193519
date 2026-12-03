@@ -1,0 +1,7 @@
+group,n_columns,columns
+1,2,vehicle_segment = market_segment
+2,4,country_of_origin = manufacturing_country = assembly_country = manufacturer_country
+3,2,engine_type = fuel_type
+4,3,transmission_drive_mode = drivetrain = drive_type
+5,2,climate_control = climate_zone
+6,2,seller_type = dealer_type

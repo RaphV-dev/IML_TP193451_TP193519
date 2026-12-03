@@ -112,15 +112,15 @@
   },
   "rows_with_any_violation": 8134,
   "outliers": {
-    "robust_z_rows": 9977,
+    "robust_z_rows": 81,
     "isolation_forest": {
       "n_flagged": 500,
-      "n_also_flagged_by_robust_z": 274,
-      "share_also_flagged": 0.548
+      "n_also_flagged_by_robust_z": 10,
+      "share_also_flagged": 0.02
     },
     "per_column": {
       "current_market_price": 0,
-      "odometer_km": 9905,
+      "odometer_km": 0,
       "annual_mileage_km": 5,
       "warranty_remaining_km": 0,
       "engine_power_hp": 0,

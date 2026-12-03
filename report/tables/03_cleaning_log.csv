@@ -1,0 +1,7 @@
+step,action,rows,columns,detail
+load reduced dataset (Step 01),read,100000,305,305 columns = 304 features + target
+market_segment vs vehicle_segment,drop,100000,304,identical to vehicle_segment
+exact duplicate rows,none found,100000,304,0 duplicated rows
+exact duplicate columns,reported only,100000,304,6 group(s) of identical columns (left to the Step 05 correlation filter)
+consistency assertions,all hard checks passed,100000,304,25 hard checks
+save cleaned dataset,written,100000,304,../data/cars_clean.parquet

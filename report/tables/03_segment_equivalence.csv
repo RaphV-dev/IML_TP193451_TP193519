@@ -1,0 +1,11 @@
+,value
+tested,True
+n_levels_vehicle_segment,8
+n_levels_market_segment,8
+share_cells_equal,1.0
+n_rows_different,0
+same_missing_pattern,True
+one_to_one_mapping,True
+identical,True
+decision,drop
+reason,identical to vehicle_segment

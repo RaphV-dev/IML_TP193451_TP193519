@@ -1,0 +1,52 @@
+check,type,expected,observed,status
+R01: price >= 500,hard,0,0 violation(s),PASS
+R01: same number of violations as Step 02,vs Step 02,0,0,PASS
+R02: odometer_km >= 0,hard,0,0 violation(s),PASS
+R02: same number of violations as Step 02,vs Step 02,0,0,PASS
+"R03: vehicle_age in [0, 30]",hard,0,0 violation(s),PASS
+R03: same number of violations as Step 02,vs Step 02,0,0,PASS
+R04: every violation is an EV row (structural zero),hard,0 non-EV rows,8134 EV rows / 0 non-EV rows,PASS
+R04: same number of violations as Step 02,vs Step 02,8134,8134,PASS
+R05: engine_power_hp >= 50,hard,0,0 violation(s),PASS
+R05: same number of violations as Step 02,vs Step 02,0,0,PASS
+"R06: length_mm in [2500, 6500]",hard,0,0 violation(s),PASS
+R06: same number of violations as Step 02,vs Step 02,0,0,PASS
+"R07: width_mm in [1400, 2300]",hard,0,0 violation(s),PASS
+R07: same number of violations as Step 02,vs Step 02,0,0,PASS
+"R08: height_mm in [1000, 2500]",hard,0,0 violation(s),PASS
+R08: same number of violations as Step 02,vs Step 02,0,0,PASS
+"R09: wheelbase_mm in [1800, 4000]",hard,0,0 violation(s),PASS
+R09: same number of violations as Step 02,vs Step 02,0,0,PASS
+"R10: curb_weight_kg in [600, 4500]",hard,0,0 violation(s),PASS
+R10: same number of violations as Step 02,vs Step 02,0,0,PASS
+R11: EV flag = 1 but charging_type = 'Not Applicable',hard,0,0 violation(s),PASS
+R11: same number of violations as Step 02,vs Step 02,0,0,PASS
+R12: EV flag = 0 but charging_type is a real charger,hard,0,0 violation(s),PASS
+R12: same number of violations as Step 02,vs Step 02,0,0,PASS
+R13: hybrid flag = 1 but hybrid_type = 'None',hard,0,0 violation(s),PASS
+R13: same number of violations as Step 02,vs Step 02,0,0,PASS
+R14: hybrid flag = 0 but hybrid_type is not 'None',hard,0,0 violation(s),PASS
+R14: same number of violations as Step 02,vs Step 02,0,0,PASS
+R15: vehicle is both EV and hybrid,hard,0,0 violation(s),PASS
+R15: same number of violations as Step 02,vs Step 02,0,0,PASS
+R16: EV flag = 0 but battery_capacity_kwh > 0,hard,0,0 violation(s),PASS
+R16: same number of violations as Step 02,vs Step 02,0,0,PASS
+R17: EV flag = 1 but battery_capacity_kwh <= 0,hard,0,0 violation(s),PASS
+R17: same number of violations as Step 02,vs Step 02,0,0,PASS
+R18: drive_type differs from the usual drive_type of its drivetrain,hard,0,0 violation(s),PASS
+R18: same number of violations as Step 02,vs Step 02,0,0,PASS
+EV rows keep their structural 0 L/100 km,hard,all equal 0,"8,134 of 8,134 non-empty EV values equal 0",PASS
+"""None"" is preserved as a category",hard,> 0,"174,989 cells in 4 columns",PASS
+"""None"": same columns / cells as Step 02",vs Step 02,4 cols / 174989 cells,"4 cols / 174,989 cells",PASS
+"""Not Applicable"" is preserved as a category",hard,> 0,"131,359 cells in 5 columns",PASS
+"""Not Applicable"": same columns / cells as Step 02",vs Step 02,5 cols / 131359 cells,"5 cols / 131,359 cells",PASS
+"""Unknown"": same columns / cells as Step 02",vs Step 02,1 cols / n/a cells,"1 cols / 33,426 cells",PASS
+target has no empty cell,hard,0,0 empty,PASS
+target minimum equals the floor (2000),hard,min = 2000,min = 2000,PASS
+share of rows at the floor matches Step 01,hard,0.0964 +/- 0.0006,0.0964,PASS
+number of floored rows matches Step 02,vs Step 02,9645,9645,PASS
+no infinite value in the numeric features,hard,0,0,PASS
+numeric feature columns containing negative values (legitimate or not: see Step 02),info,,0,INFO
+no column has more than 8 % empty cells (data card: 2-8 %),vs data card,<= 8 %,max = 6.00 %,PASS
+number of columns with empty cells matches Step 02 (86),vs Step 02,86,86,PASS
+"columns with at least one empty cell (kept as they are, imputed in Step 05)",info,,86,INFO
