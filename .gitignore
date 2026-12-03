@@ -14,3 +14,7 @@ venv/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Generated preprocessing artifacts (re-created by notebook 05)
+data/processed/
+models/*.joblib
