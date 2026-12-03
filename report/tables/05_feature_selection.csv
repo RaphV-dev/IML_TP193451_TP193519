@@ -1,0 +1,296 @@
+feature,group,decision,reason,missing_share_train
+ac_charging_time_hours,numeric/binary,drop,|Spearman rho| > 0.95 (kept electric_range_km),0.0
+accident_history,numeric/binary,drop,|Spearman rho| > 0.95 (kept accident_count),0.0
+battery_capacity_kwh,numeric/binary,drop,|Spearman rho| > 0.95 (kept electric_range_km),0.0
+battery_health_percent,numeric/binary,drop,|Spearman rho| > 0.95 (kept electric_range_km),0.001825
+battery_warranty_km,numeric/binary,drop,|Spearman rho| > 0.95 (kept electric_range_km),0.0024375
+battery_warranty_years,numeric/binary,drop,|Spearman rho| > 0.95 (kept electric_range_km),0.00235
+charging_time_hours,numeric/binary,drop,|Spearman rho| > 0.95 (kept electric_range_km),0.0
+city_driving_percent,numeric/binary,drop,|Spearman rho| > 0.95 (kept highway_driving_percent),0.0
+co2_emissions_g_km,numeric/binary,drop,|Spearman rho| > 0.95 (kept fuel_consumption_combined_l_100km),0.02965
+damage_estimate,numeric/binary,drop,|Spearman rho| > 0.95 (kept accident_count),0.0597375
+dc_fast_charge_time_minutes,numeric/binary,drop,|Spearman rho| > 0.95 (kept electric_range_km),0.0
+electric_assist_level,numeric/binary,drop,|Spearman rho| > 0.95 (kept electric_motor_power_hp),0.0
+energy_consumption_kwh_100km,numeric/binary,drop,|Spearman rho| > 0.95 (kept electric_range_km),0.0
+engine_cylinders,numeric/binary,drop,|Spearman rho| > 0.95 (kept engine_displacement_cc),0.0
+engine_power_hp,numeric/binary,drop,|Spearman rho| > 0.95 (kept combined_system_power_hp),0.0
+ev_flag,numeric/binary,drop,|Spearman rho| > 0.95 (kept electric_range_km),0.0
+first_owner,numeric/binary,drop,|Spearman rho| > 0.95 (kept ownership_transfer_count),0.0
+fuel_consumption_city_l_100km,numeric/binary,drop,|Spearman rho| > 0.95 (kept fuel_consumption_combined_l_100km),0.0392875
+fuel_consumption_highway_l_100km,numeric/binary,drop,|Spearman rho| > 0.95 (kept fuel_consumption_combined_l_100km),0.0394625
+fuel_cost_index,numeric/binary,drop,|Spearman rho| > 0.95 (kept fuel_cost_per_100km),0.0
+hybrid_flag,numeric/binary,drop,|Spearman rho| > 0.95 (kept electric_motor_power_hp),0.0
+last_service_mileage,numeric/binary,drop,|Spearman rho| > 0.95 (kept odometer_km),0.0501625
+maintenance_risk_score,numeric/binary,drop,|Spearman rho| > 0.95 (kept maintenance_cost_total),0.040375
+major_repair_probability,numeric/binary,drop,|Spearman rho| > 0.95 (kept average_breakdown_frequency),0.0
+major_service_count,numeric/binary,drop,|Spearman rho| > 0.95 (kept service_count),0.0
+manufacturer_warranty_years,numeric/binary,drop,|Spearman rho| > 0.95 (kept manufacturer_warranty_km),0.0
+minor_accident_count,numeric/binary,drop,|Spearman rho| > 0.95 (kept accident_count),0.0
+minor_repair_count,numeric/binary,drop,|Spearman rho| > 0.95 (kept repair_count),0.0
+minor_service_count,numeric/binary,drop,|Spearman rho| > 0.95 (kept service_count),0.0
+next_service_due_km,numeric/binary,drop,|Spearman rho| > 0.95 (kept odometer_km),0.049325
+oil_change_frequency,numeric/binary,drop,|Spearman rho| > 0.95 (kept service_count),0.0
+overall_condition_score,numeric/binary,drop,|Spearman rho| > 0.95 (kept interior_condition_score),0.01
+reliability_score,numeric/binary,drop,|Spearman rho| > 0.95 (kept average_breakdown_frequency),0.0195375
+valve_count,numeric/binary,drop,|Spearman rho| > 0.95 (kept engine_displacement_cc),0.02945
+vehicle_age,numeric/binary,drop,|Spearman rho| > 0.95 (kept service_count),0.0
+warranty_remaining_years,numeric/binary,drop,|Spearman rho| > 0.95 (kept warranty_remaining_months),0.0401
+360_camera,kept,keep,retained,0.0
+abs,kept,keep,retained,0.0
+acceleration_score,kept,keep,retained,0.0
+accident_count,kept,keep,retained,0.0
+accident_repair_count,kept,keep,retained,0.0
+accident_risk_score,kept,keep,retained,0.0300875
+accident_severity,kept,keep,retained,0.0
+adaptive_cruise_control,kept,keep,retained,0.0
+adaptive_headlights,kept,keep,retained,0.0
+airbag_count,kept,keep,retained,0.0099625
+airbag_deployment_history,kept,keep,retained,0.0
+alloy_wheels,kept,keep,retained,0.0
+ambient_lighting,kept,keep,retained,0.0
+android_auto,kept,keep,retained,0.0
+annual_mileage_km,kept,keep,retained,0.0
+apple_carplay,kept,keep,retained,0.0
+automatic_emergency_braking,kept,keep,retained,0.0
+automatic_headlights,kept,keep,retained,0.0
+automatic_parking,kept,keep,retained,0.0
+average_annual_maintenance_cost,kept,keep,retained,0.039675
+average_breakdown_frequency,kept,keep,retained,0.0
+average_commute_distance_km,kept,keep,retained,0.04025
+average_income_region,kept,keep,retained,0.0
+battery_replacement_count,kept,keep,retained,0.0
+blind_spot_monitor,kept,keep,retained,0.0
+bluetooth,kept,keep,retained,0.0
+body_repair_count,kept,keep,retained,0.0
+body_type,kept,keep,retained,0.0
+brake_service_count,kept,keep,retained,0.0
+braking_score,kept,keep,retained,0.0
+brand_group,kept,keep,retained,0.0
+brand_market_share,kept,keep,retained,0.0
+brand_premium_index,kept,keep,retained,0.0
+brand_reliability_score,kept,keep,retained,0.0
+brand_reputation_score,kept,keep,retained,0.0
+brand_segment,kept,keep,retained,0.0
+breakdown_count,kept,keep,retained,0.050175
+camshaft_type,kept,keep,retained,0.049475
+cargo_capacity_l,kept,keep,retained,0.0201625
+certified_pre_owned,kept,keep,retained,0.0
+charging_type,kept,keep,retained,0.0
+child_occupant_rating,kept,keep,retained,0.0296625
+city,kept,keep,retained,0.0
+city_type,kept,keep,retained,0.0
+climate_control,kept,keep,retained,0.0
+clutch_type,kept,keep,retained,0.020075
+combined_system_power_hp,kept,keep,retained,0.0
+comfort_feature_count,kept,keep,retained,0.0
+commercial_vehicle,kept,keep,retained,0.0
+compression_ratio,kept,keep,retained,0.0395125
+condition_grade,kept,keep,retained,0.010075
+connected_car_features,kept,keep,retained,0.0
+convertible_roof,kept,keep,retained,0.0
+country,kept,keep,retained,0.0
+country_of_origin,kept,keep,retained,0.0
+curb_weight_kg,kept,keep,retained,0.0
+daytime_running_lights,kept,keep,retained,0.0
+dealer_certified_status,kept,keep,retained,0.0
+dealer_customer_satisfaction,kept,keep,retained,0.0600625
+dealer_experience_years,kept,keep,retained,0.059525
+dealer_inventory_size,kept,keep,retained,0.0605625
+dealer_listing,kept,keep,retained,0.0
+dealer_rating,kept,keep,retained,0.05955
+dealer_sales_volume,kept,keep,retained,0.0
+dealer_service_center,kept,keep,retained,0.0
+digital_instrument_cluster,kept,keep,retained,0.0
+driver_attention_monitor,kept,keep,retained,0.0
+driving_frequency,kept,keep,retained,0.0
+dual_zone_climate,kept,keep,retained,0.0
+ebd,kept,keep,retained,0.0
+eco_driving_score,kept,keep,retained,0.0
+economy_segment,kept,keep,retained,0.0
+electric_motor_power_hp,kept,keep,retained,0.0
+electric_range_km,kept,keep,retained,0.0
+electrical_reliability_score,kept,keep,retained,0.0301125
+electrical_repair_count,kept,keep,retained,0.0
+emission_rating,kept,keep,retained,0.0
+emission_standard,kept,keep,retained,0.029725
+emission_test_status,kept,keep,retained,0.0298
+engine_aspiration,kept,keep,retained,0.0
+engine_code_category,kept,keep,retained,0.0501
+engine_configuration,kept,keep,retained,0.0
+engine_displacement_cc,kept,keep,retained,0.0
+engine_efficiency_score,kept,keep,retained,0.0
+engine_reliability_score,kept,keep,retained,0.0307625
+engine_repair_count,kept,keep,retained,0.0
+engine_start_stop,kept,keep,retained,0.0296375
+engine_torque_nm,kept,keep,retained,0.0
+engine_type,kept,keep,retained,0.0
+environmental_score,kept,keep,retained,0.0
+estimated_annual_fuel_cost,kept,keep,retained,0.0302625
+extended_warranty,kept,keep,retained,0.0397
+exterior_condition_score,kept,keep,retained,0.0
+family_segment,kept,keep,retained,0.0
+fast_charging_support,kept,keep,retained,0.0
+fleet_vehicle,kept,keep,retained,0.0
+fog_lights,kept,keep,retained,0.0
+folding_mirrors,kept,keep,retained,0.0
+forward_collision_warning,kept,keep,retained,0.0
+front_headroom_mm,kept,keep,retained,0.0303375
+front_legroom_mm,kept,keep,retained,0.03
+front_tire_profile,kept,keep,retained,0.0297875
+front_tire_width_mm,kept,keep,retained,0.0303125
+fuel_consumption_combined_l_100km,kept,keep,retained,0.0
+fuel_cost_per_100km,kept,keep,retained,0.0
+fuel_efficiency_kmpl,kept,keep,retained,0.0299375
+fuel_efficiency_score,kept,keep,retained,0.0
+fuel_injection_type,kept,keep,retained,0.039925
+fuel_price_index,kept,keep,retained,0.0
+fuel_price_per_liter,kept,keep,retained,0.029725
+fuel_system,kept,keep,retained,0.0
+fuel_tank_capacity_l,kept,keep,retained,0.0
+green_vehicle_score,kept,keep,retained,0.0
+gross_vehicle_weight_kg,kept,keep,retained,0.0
+ground_clearance_mm,kept,keep,retained,0.0
+handling_score,kept,keep,retained,0.0
+heated_mirrors,kept,keep,retained,0.0
+heated_seats,kept,keep,retained,0.0
+heated_steering_wheel,kept,keep,retained,0.0
+height_mm,kept,keep,retained,0.0
+highway_access,kept,keep,retained,0.0
+highway_driving_percent,kept,keep,retained,0.0
+hill_descent_control,kept,keep,retained,0.0
+hill_start_assist,kept,keep,retained,0.0
+hybrid_type,kept,keep,retained,0.0016875
+infotainment_system,kept,keep,retained,0.0099375
+inspection_available,kept,keep,retained,0.0
+inspection_status,kept,keep,retained,0.03015
+inspection_status_reg,kept,keep,retained,0.03
+insurance_claim_count,kept,keep,retained,0.0
+insurance_premium_index,kept,keep,retained,0.0400375
+insurance_risk_score,kept,keep,retained,0.0394375
+insurance_status,kept,keep,retained,0.0399375
+insurance_type,kept,keep,retained,0.03985
+interior_condition_score,kept,keep,retained,0.0
+keyless_entry,kept,keep,retained,0.0
+lane_departure_warning,kept,keep,retained,0.0
+lane_keep_assist,kept,keep,retained,0.0
+leather_interior,kept,keep,retained,0.0
+led_headlights,kept,keep,retained,0.0
+length_mm,kept,keep,retained,0.0
+luxury_feature_count,kept,keep,retained,0.0
+luxury_segment,kept,keep,retained,0.0
+maintenance_cost_total,kept,keep,retained,0.0397875
+maintenance_frequency,kept,keep,retained,0.0
+major_accident_count,kept,keep,retained,0.0
+major_repair_count,kept,keep,retained,0.0
+make,kept,keep,retained,0.0
+manufacturer_warranty_km,kept,keep,retained,0.0
+maximum_cargo_capacity_l,kept,keep,retained,0.0403875
+mechanical_condition_score,kept,keep,retained,0.0
+mechanical_reliability_score,kept,keep,retained,0.0300875
+mechanical_risk_score,kept,keep,retained,0.029825
+memory_seats,kept,keep,retained,0.0
+model,kept,keep,retained,0.0
+model_variant,kept,keep,retained,0.0204875
+mountainous_area,kept,keep,retained,0.0
+navigation_system,kept,keep,retained,0.0
+new_used_status,kept,keep,retained,0.0
+night_vision,kept,keep,retained,0.0
+number_of_previous_owners,kept,keep,retained,0.0
+odometer_km,kept,keep,retained,0.0
+offroad_driving_percent,kept,keep,retained,0.0
+offroad_environment,kept,keep,retained,0.0
+overall_safety_score,kept,keep,retained,0.019775
+ownership_duration_years,kept,keep,retained,0.0
+ownership_transfer_count,kept,keep,retained,0.0
+paint_condition_score,kept,keep,retained,0.0
+panoramic_roof,kept,keep,retained,0.0
+parking_difficulty,kept,keep,retained,0.050025
+parking_sensors,kept,keep,retained,0.0
+pedestrian_protection_rating,kept,keep,retained,0.040025
+performance_feature_count,kept,keep,retained,0.0
+performance_score,kept,keep,retained,0.0
+performance_segment,kept,keep,retained,0.0
+population_density,kept,keep,retained,0.0
+power_mirrors,kept,keep,retained,0.0
+power_seat,kept,keep,retained,0.0
+power_tailgate,kept,keep,retained,0.0
+power_to_weight_ratio,kept,keep,retained,0.0
+premium_audio,kept,keep,retained,0.0
+previous_usage_type,kept,keep,retained,0.0
+private_listing,kept,keep,retained,0.0
+public_transport_score,kept,keep,retained,0.0500875
+push_button_start,kept,keep,retained,0.0
+quarter_mile_seconds,kept,keep,retained,0.0
+rain_sensing_wipers,kept,keep,retained,0.0
+rear_camera,kept,keep,retained,0.0
+rear_entertainment_system,kept,keep,retained,0.0
+rear_headroom_mm,kept,keep,retained,0.0302875
+rear_legroom_mm,kept,keep,retained,0.0298
+rear_tire_profile,kept,keep,retained,0.0303625
+rear_tire_width_mm,kept,keep,retained,0.03005
+regenerative_braking,kept,keep,retained,0.0
+region,kept,keep,retained,0.0
+registration_status,kept,keep,retained,0.020125
+rental_vehicle,kept,keep,retained,0.0
+repair_count,kept,keep,retained,0.0
+road_quality,kept,keep,retained,0.0
+road_tax_status,kept,keep,retained,0.0300875
+roadside_assistance_calls,kept,keep,retained,0.0493375
+roof_rails,kept,keep,retained,0.0
+safety_assist_rating,kept,keep,retained,0.03915
+safety_feature_count,kept,keep,retained,0.0
+seat_count,kept,keep,retained,0.0
+seat_material,kept,keep,retained,0.0102
+seller_type,kept,keep,retained,0.0
+service_count,kept,keep,retained,0.0
+service_history_quality,kept,keep,retained,0.0394875
+spare_tire,kept,keep,retained,0.0
+speaker_count,kept,keep,retained,0.01935
+stability_control,kept,keep,retained,0.0
+steering_wheel_material,kept,keep,retained,0.0305375
+structural_damage,kept,keep,retained,0.0
+sunroof,kept,keep,retained,0.0
+supercharged,kept,keep,retained,0.019875
+suspension_repair_count,kept,keep,retained,0.0
+taxi_vehicle,kept,keep,retained,0.0
+technology_feature_count,kept,keep,retained,0.0
+tire_condition_score,kept,keep,retained,0.0
+tire_pressure_monitoring,kept,keep,retained,0.0
+tire_replacement_count,kept,keep,retained,0.0
+tire_season,kept,keep,retained,0.03975
+tire_type,kept,keep,retained,0.0197625
+top_speed_kmh,kept,keep,retained,0.0
+torque_to_weight_ratio,kept,keep,retained,0.0
+total_feature_count,kept,keep,retained,0.0
+total_repair_cost,kept,keep,retained,0.0491625
+touchscreen_size_in,kept,keep,retained,0.0299625
+traction_control,kept,keep,retained,0.0
+traffic_level,kept,keep,retained,0.0
+traffic_sign_recognition,kept,keep,retained,0.0
+transmission_drive_mode,kept,keep,retained,0.0
+transmission_gears,kept,keep,retained,0.0
+transmission_reliability_score,kept,keep,retained,0.0298375
+transmission_repair_count,kept,keep,retained,0.0
+transmission_type,kept,keep,retained,0.0
+tri_zone_climate,kept,keep,retained,0.0
+turbocharged,kept,keep,retained,0.019725
+urban_rural,kept,keep,retained,0.0
+usage_type,kept,keep,retained,0.0
+usb_ports,kept,keep,retained,0.0
+vehicle_class,kept,keep,retained,0.0
+vehicle_condition,kept,keep,retained,0.01005
+vehicle_risk_score,kept,keep,retained,0.0
+vehicle_segment,kept,keep,retained,0.0
+ventilated_seats,kept,keep,retained,0.0
+voice_control,kept,keep,retained,0.0
+warranty_available,kept,keep,retained,0.0
+warranty_claim_count,kept,keep,retained,0.0499875
+warranty_remaining_km,kept,keep,retained,0.0403375
+warranty_remaining_months,kept,keep,retained,0.0
+warranty_status,kept,keep,retained,0.029775
+weather_risk_index,kept,keep,retained,0.05015
+wheel_diameter_in,kept,keep,retained,0.020125
+wheelbase_mm,kept,keep,retained,0.0
+width_mm,kept,keep,retained,0.0
+wireless_charging,kept,keep,retained,0.0
+zero_to_100_kmh_seconds,kept,keep,retained,0.0
