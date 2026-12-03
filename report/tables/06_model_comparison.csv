@@ -1,0 +1,3 @@
+rank_by_MAE,model,validation_rows,MAE,RMSE,R2,RMSE_log,training_seconds,rank_by_RMSE,mlp_best_params
+1,MLP (RandomizedSearchCV),16000,1627.093139896044,3346.743398270201,0.9845491449895547,0.10657647840812556,1250.4506505000172,1,"{""activation"": ""tanh"", ""alpha"": 0.001, ""batch_size"": 256, ""hidden_layer_sizes"": [128, 64], ""learning_rate_init"": 0.001}"
+2,Random Forest,16000,2056.361832799323,4128.336754969066,0.9764897136530778,0.16119866022918175,1971.2110115999822,2,"{""activation"": ""tanh"", ""alpha"": 0.001, ""batch_size"": 256, ""hidden_layer_sizes"": [128, 64], ""learning_rate_init"": 0.001}"
