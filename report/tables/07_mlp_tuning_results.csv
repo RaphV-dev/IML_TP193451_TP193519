@@ -1,0 +1,13 @@
+rank_test_score,learning_rate_init,mean_train_RMSE_log,mean_CV_RMSE_log,std_CV_RMSE_log,train_CV_gap_log,is_best_config,best_params_json,params_availability
+1,0.001,0.083053,0.113077,0.000902,0.030023,True,"{""activation"": ""tanh"", ""alpha"": 0.0001, ""batch_size"": 256, ""hidden_layer_sizes"": [128, 64], ""learning_rate_init"": 0.001}",full
+2,0.0005,0.08401,0.116598,0.000319,0.032587,False,,learning_rate_init only (truncated in the original output)
+3,0.002,0.09135,0.12177,0.001736,0.03042,False,,learning_rate_init only (truncated in the original output)
+4,0.0005,0.084111,0.123166,0.00093,0.039055,False,,learning_rate_init only (truncated in the original output)
+5,0.002,0.104007,0.124015,0.006947,0.020008,False,,learning_rate_init only (truncated in the original output)
+6,0.002,0.089166,0.124093,0.000775,0.034927,False,,learning_rate_init only (truncated in the original output)
+7,0.002,0.092083,0.1241,0.001369,0.032017,False,,learning_rate_init only (truncated in the original output)
+8,0.001,0.087549,0.125134,0.000421,0.037585,False,,learning_rate_init only (truncated in the original output)
+9,0.001,0.101457,0.126004,0.001368,0.024548,False,,learning_rate_init only (truncated in the original output)
+10,0.001,0.099201,0.12669,0.002632,0.027489,False,,learning_rate_init only (truncated in the original output)
+11,0.002,0.105947,0.133752,0.001369,0.027805,False,,learning_rate_init only (truncated in the original output)
+12,0.0005,0.130402,0.153808,0.021094,0.023406,False,,learning_rate_init only (truncated in the original output)

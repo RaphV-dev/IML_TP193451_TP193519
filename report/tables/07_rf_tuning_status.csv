@@ -1,0 +1,12 @@
+item,value,evidence_status,note
+search_status,not completed: execution time too long,observed,"Manually interrupted (KeyboardInterrupt inside a Cross-Validation fit, before the refit)."
+planned_configurations,6,planned,"RandomizedSearchCV, 3-fold Cross-Validation."
+planned_fits,18 CV fits + 1 refit,planned,"6 configurations x 3 folds, then one refit on the Fit Set."
+completed_cv_fits,unknown,not recorded,The number of finished fits was not recorded before the interruption.
+tuning_metrics,none,not available,No Random Forest tuning result exists.
+observed_minutes_before_interrupt,215,manual note,Read by hand: no timestamp is stored in the notebook.
+estimated_search_hours,7.12,extrapolation,Order of magnitude only: linear scaling of the Step 06 fit time with the number of training rows.
+rf_step06_fit_seconds,1971.21,measured,"One fit on the Fit Set (64,000 rows)."
+mlp_step07_search_seconds,2523.12,measured,36 CV fits + 1 refit.
+rf_role,"Step 06 baseline, fixed hyperparameters, not tuned",decision,"{""max_depth"": 24, ""max_features"": 0.7, ""min_samples_leaf"": 3, ""n_estimators"": 150}"
+hardware,"Intel Core i7-1355U, 16 GB RAM, no dedicated GPU",context,Machine used for all experiments.
