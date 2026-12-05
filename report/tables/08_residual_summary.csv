@@ -1,0 +1,3 @@
+model,mean_residual_log,std_residual_log,share_abs_residual_log_below_0.10,share_abs_residual_log_above_0.30,mean_signed_error_price,p95_absolute_error_price
+"MLP (tuned, Step 06 configuration)",0.0036120898958863705,0.10169827674598549,0.69115,0.00715,105.22042054953035,6055.204283236674
+Random Forest (not tuned),0.0013281631672068348,0.15423838788316588,0.5697,0.0638,-458.2005012528704,7749.297953576978
